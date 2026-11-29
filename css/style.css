@@ -1492,3 +1492,12 @@ nav a:hover {
         height: 400px;
     }
 }
+
+/* GALLERY IMAGE FIX */
+.gallery-grid img {
+    width: 100% !important;
+    height: 420px !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    overflow: hidden;
+}
