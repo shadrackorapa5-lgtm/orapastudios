@@ -1447,7 +1447,7 @@ nav a:hover {
     height: 500px !important;
 
     display: block;
-    object-fit: contain !important;
+    object-fit: cover !important;
     object-position: center !important;
 
     background: transparent !important;
