@@ -35,7 +35,8 @@ if (bookingForm) {
       "Details: " + message
     ].join("\n");
 
-    <a href="https://wa.me/256782522004" target="_blank" rel="noopener">Chat on WhatsApp</a>
+   <a href="https://wa.me" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+
     window.location.href = whatsappUrl;
   });
 }
