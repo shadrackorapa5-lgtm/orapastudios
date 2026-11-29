@@ -433,22 +433,22 @@ h2 em {
   background: #fff;
 }
 
-/* ROUNDED GALLERY PHOTOGRAPHS */
-.preview-grid img,
-.gallery-grid img {
-    border-radius: 18px;
-    overflow: hidden;
-}
-
 .preview-grid img,
 .gallery-grid img {
   width: 100%;
   aspect-ratio: 4 / 5;
   height: auto;
-  object-fit: contain;
-  object-position: center;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 20px;
   display: block;
   background: #101010;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.gallery-grid img:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(217, 181, 109, 0.35);
 }
 
 .gallery-grid figcaption {
