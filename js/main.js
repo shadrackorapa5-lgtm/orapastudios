@@ -84,7 +84,7 @@ galleryImages.forEach((img, index) => {
     };
 
     nextPhoto.src = galleryPhotos[nextIndex];
-  }, 10000);
+  }, 30000);
 });
 
 
