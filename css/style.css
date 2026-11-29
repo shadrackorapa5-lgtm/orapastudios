@@ -1444,10 +1444,10 @@ nav a:hover {
 
 .gallery-grid img {
     width: 100% !important;
-    height: 400px !important;
+    height: 1000px !important;
 
     display: block;
-    object-fit: cover !important;
+    object-fit: contain !important;
     object-position: center !important;
 
     background: transparent !important;
