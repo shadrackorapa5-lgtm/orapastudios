@@ -1499,5 +1499,6 @@ nav a:hover {
     height: 420px !important;
     object-fit: contain !important;
     object-position: center center !important;
-    overflow: hidden;
+    background: var(--bg) !important;
+    border-radius: 20px;
 }
